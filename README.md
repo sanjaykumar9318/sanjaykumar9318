@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sanjay Kumar S</h1>
-<h3 align="center">Full Stack Developer | Backend Enthusiast | MERN Stack Developer</h3>
+<h3 align="center">Full Stack Developer | Backend Enthusiast </h3>
 
 <p align="center">
 I'm passionate about building scalable backend systems, RESTful APIs, and full-stack web applications using modern technologies.
