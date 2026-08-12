@@ -97,20 +97,6 @@ An AI-powered text-to-image SaaS application.
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sanjaykumar9318&show_icons=true&theme=github_dark"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sanjaykumar9318&theme=github-dark"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaykumar9318&layout=compact&theme=github_dark"/>
-
-</p>
-
----
-
 # 📫 Connect With Me
 
 📧 Email
